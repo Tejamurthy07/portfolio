@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tejamurthy - Developer Portfolio</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+
+        body{
+            background-color: rgb(0,0,33);
+            color: white;
+            font-family: 'Poppins', sans-serif;
+
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        nav{
+           display: flex;
+           justify-content: space-around;
+           align-items: center; 
+           height: 80px;
+           background-color: rgb(18,18,62);
+
+           position: sticky;   
+           top: 0;             
+           z-index: 1000; 
+        }
+
+        nav ul{
+            display: flex;
+        }
+
+        nav ul li{
+            list-style: none;
+            margin: 0 23px;
+        }
+
+        nav ul li a{
+            text-decoration: none;
+            color: white;
+        }
+
+        nav ul li a:hover{
+            color: rgb(153, 153, 226);
+        }
+
+        .left{
+           font-size: 1.5rem; 
+        }
+
+        main{
+            flex: 1;
+        }
+
+        .firstSection{
+            display: flex;
+            justify-content: space-around;
+            margin: 130px 0;
+            align-items: center;
+        }
+
+        .firstSection > div{
+            width: 30%;
+        }
+
+        .leftSection{
+            font-size: 3rem;
+        }
+
+        .rightSection img{
+            width: 80%;
+        }
+
+        .purple{
+            color: blueviolet;
+        }
+
+        .text-gray{
+            color: gray;
+        }
+
+        #element{
+            color: rgb(170,107,228);
+        }
+
+        main hr{
+            border: 0;
+            background: #9c97f1;
+            height: 1.2rem;
+            margin: 40px 84px;
+        }
+
+        .secondSection{
+            max-width: 80vw;
+            margin: auto;
+        }
+
+        .secondSection h1{
+            font-size: 1.9rem;
+        }
+
+        .secondSection .box{
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .secondSection .vertical{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 30%;
+            text-align: center;
+        }
+
+        .vertical-title{
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: rgb(170,107,228);
+            font-weight: 600;
+        }
+
+        .vertical-desc{
+            font-size: 0.9rem;
+            color: gray;
+        }
+
+        footer{
+            background-color: rgb(18,18,62);
+        }
+
+        .footer{
+            display: flex;
+            justify-content: space-evenly;
+            padding: 40px 0;
+            margin: 0 122px;
+        }
+
+        .footer ul{
+            list-style: none;
+        }
+
+        .footer ul li{
+            margin: 10px 0;
+        }
+
+        .footer a{
+            color: gray;
+            text-decoration: none;
+        }
+
+        .footer a:hover{
+            color: white;
+        }
+
+        .footer h1{
+            font-size: 1.2rem;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <div class="left">PORTFOLIO</div>
+        <div class="right">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="project.html">Projects</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="skill.html">Skills</a></li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+<section class="firstSection">
+    <div class="leftSection">
+        Hi, My name is <span class="purple">Tejamurthy K S</span>
+        <div>and I am passionate</div>
+        <span id="element"></span>
+    </div>
+
+    <div class="rightSection">
+        <img src="developer.png"> 
+    </div>
+</section>
+
+<hr>
+
+<section class="secondSection">
+    <span class="text-gray">What I have done so far</span>
+    <h1>Past Experience</h1>
+
+    <div class="box">
+
+        <div class="vertical">
+            <div class="vertical-title">
+                Web Development Intern
+            </div>
+            <div class="vertical-desc">
+                Worked on building responsive web pages using HTML, CSS, and JavaScript. Improved UI and fixed bugs.
+            </div>
+        </div>
+
+        <div class="vertical">
+            <div class="vertical-title">
+                Java Developer Intern
+            </div>
+            <div class="vertical-desc">
+                Developed backend features using Java and Spring Boot. Worked on REST APIs and database integration.
+            </div>
+        </div>
+
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <div class="footer">
+        <div class="first">
+            <h1>Tejamurthy K S <br> Developer Portfolio</h1>
+        </div>
+
+        <div class="second">
+            <ul>
+                <li>
+                    <a href="mailto:tejateja720418@gmail.com">
+                        tejateja720418@gmail.com
+                    </a>
+                </li>
+                <li>
+                    <a href="tel:+917204182953">
+                        +91 7204182953
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</footer>
+
+<script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+<script>
+    var typed = new Typed('#element',{
+        strings: ['Java Full Stack Developer','Web Developer','Backend Developer'],
+        typeSpeed: 50,
+    });
+</script>
+
+</body>
+</html>

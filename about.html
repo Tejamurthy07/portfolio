@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Tejamurthy</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+
+        body{
+            background-color: rgb(0,0,33);
+            color: white;
+            font-family: 'Poppins', sans-serif;
+
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        nav{
+           display: flex;
+           justify-content: space-around;
+           align-items: center; 
+           height: 80px;
+           background-color: rgb(18,18,62);
+
+           position: sticky;   
+           top: 0;             
+           z-index: 1000; 
+        }
+
+        nav ul{
+            display: flex;
+        }
+
+        nav ul li{
+            list-style: none;
+            margin: 0 23px;
+        }
+
+        nav ul li a{
+            text-decoration: none;
+            color: white;
+        }
+
+        nav ul li a:hover{
+            color: rgb(153, 153, 226);
+        }
+
+        .left{
+           font-size: 1.5rem; 
+        }
+
+        main{
+            flex: 1;
+        }
+
+        section{
+            max-width: 80vw;
+            margin: auto;
+            padding: 80px 0;
+        }
+
+        h1{
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        p{
+            color: gray;
+            line-height: 1.6;
+        }
+
+        footer{
+            background-color: rgb(18,18,62);
+        }
+
+        .footer{
+            display: flex;
+            justify-content: space-evenly;
+            padding: 40px 0;
+            margin: 0 122px;
+        }
+
+        .footer ul{
+            list-style: none;
+        }
+
+        .footer ul li{
+            margin: 10px 0;
+        }
+
+        .footer a{
+            color: gray;
+            text-decoration: none;
+        }
+
+        .footer a:hover{
+            color: white;
+        }
+
+        .footer h1{
+            font-size: 1.2rem;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <div class="left">PORTFOLIO</div>
+        <div class="right">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="project.html">Projects</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="skill.html">Skills</a></li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+<main>
+<section>
+    <h1>About Me</h1>
+    <p>
+        I am Tejamurthy K S, a Java Full Stack Developer with strong knowledge in 
+        Spring Boot, React, and Microservices architecture. 
+        I am passionate about building scalable and efficient web applications.
+    </p>
+
+    <br>
+
+    <p>
+        I have worked on projects like an Audition Application and an E-commerce website, 
+        where I implemented both frontend and backend functionalities.
+    </p>
+</section>
+</main>
+
+<footer>
+    <div class="footer">
+        <div class="first">
+            <h1>Tejamurthy K S <br> Developer Portfolio</h1>
+        </div>
+
+        <div class="second">
+            <ul>
+                <li>
+                    <a href="mailto:tejateja720418@gmail.com">
+                        tejateja720418@gmail.com
+                    </a>
+                </li>
+                <li>
+                    <a href="tel:+917204182953">
+                        +91 7204182953
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

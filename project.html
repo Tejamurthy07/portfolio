@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Tejamurthy</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+
+        body{
+            background-color: rgb(0,0,33);
+            color: white;
+            font-family: 'Poppins', sans-serif;
+
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        nav{
+           display: flex;
+           justify-content: space-around;
+           align-items: center; 
+           height: 80px;
+           background-color: rgb(18,18,62);
+
+           position: sticky;   
+           top: 0;             
+           z-index: 1000; 
+        }
+
+        nav ul{
+            display: flex;
+        }
+
+        nav ul li{
+            list-style: none;
+            margin: 0 23px;
+        }
+
+        nav ul li a{
+            text-decoration: none;
+            color: white;
+        }
+
+        nav ul li a:hover{
+            color: rgb(153, 153, 226);
+        }
+
+        .left{
+           font-size: 1.5rem; 
+        }
+
+        main{
+            flex: 1;
+        }
+
+        section{
+            max-width: 80vw;
+            margin: auto;
+            padding: 80px 0;
+        }
+
+        h1{
+            font-size: 2rem;
+            margin-bottom: 30px;
+        }
+
+        .project{
+            margin-bottom: 30px;
+        }
+
+        .project h3{
+            color: rgb(170,107,228);
+            margin-bottom: 10px;
+        }
+
+        .project p{
+            color: gray;
+            line-height: 1.6;
+        }
+
+        footer{
+            background-color: rgb(18,18,62);
+        }
+
+        .footer{
+            display: flex;
+            justify-content: space-evenly;
+            padding: 40px 0;
+        }
+
+        .footer ul{
+            list-style: none;
+        }
+
+        .footer ul li{
+            margin: 10px 0;
+        }
+
+        .footer a{
+            color: gray;
+            text-decoration: none;
+        }
+
+        .footer a:hover{
+            color: white;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <div class="left">PORTFOLIO</div>
+        <div class="right">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="skill.html">Skills</a></li>
+               
+            </ul>
+        </div>
+    </nav>
+</header>
+
+<main>
+<section>
+    <h1>My Projects</h1>
+
+    <div class="project">
+        <h3>Audition Application</h3>
+        <p><strong>Technologies:</strong> Java, Spring Boot, React, REST APIs, JWT, MySQL</p>
+        <p>
+            Developed an Audition Application using Microservices architecture with Spring Boot, 
+            focusing on scalability, maintainability, and service separation.
+        </p>
+        <p>
+            Implemented REST APIs, service communication, authentication using JWT, 
+            and real-world application workflow design.
+        </p>
+    </div>
+
+    <div class="project">
+        <h3>E-commerce Website</h3>
+        <p><strong>Technologies:</strong> React.js, HTML, CSS, JavaScript, Bootstrap</p>
+        <p>
+            Developed a responsive E-Commerce web application using React with reusable components 
+            and modern UI design.
+        </p>
+        <p>
+            Implemented product listing, category-based filtering, and dynamic routing using React Router.
+        </p>
+        <p>
+            Managed application state efficiently to ensure smooth user interaction and performance.
+        </p>
+    </div>
+
+    <div class="project">
+        <h3>Restaurant Management System</h3>
+        <p><strong>Technologies:</strong> Java (J2EE), Servlets, JSP, HTML, CSS, JavaScript</p>
+        <p>
+            Developed a Java-based web application to manage restaurant operations with a user-friendly interface.
+        </p>
+        <p>
+            Focused on backend development including business logic, database interaction, 
+            data validation, and system reliability.
+        </p>
+    </div>
+
+</section>
+</main>
+
+<footer>
+    <div class="footer">
+        <div>
+             <h2>Tejamurthy K S <br> Developer Portfolio</h2>
+        </div>
+
+        <div>
+            <ul>
+                <li>
+                    <a href="mailto:tejateja720418@gmail.com">
+                        tejateja720418@gmail.com
+                    </a>
+                </li>
+                <li>
+                    <a href="tel:+917204182953">
+                        +91 7204182953
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
